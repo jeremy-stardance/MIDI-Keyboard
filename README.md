@@ -2,7 +2,7 @@
 
 This is for week 3 of Hack Club Half-Life
 
-![Image](https://github.com/jeremy-stardance/MIDI-Keyboard/blob/main/Images/Screenshot%202026-10-20%20150213.png)
+![Image](https://github.com/jeremy-stardance/MIDI-Keyboard/blob/main/Images/Schematic.png)
 
 This is my schematic for eight buttons, run on an Arduino Pro Micro. It should allow me to create an output of notes C through to C.
 
