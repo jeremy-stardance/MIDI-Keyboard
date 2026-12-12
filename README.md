@@ -8,7 +8,7 @@ This is my schematic for eight buttons, run on an Arduino Pro Micro. It should a
 
 ![Image](https://github.com/jeremy-stardance/MIDI-Keyboard/blob/main/Images/Screenshot%202026-10-22%20112521.png)
 
-Here is the PCB design. The wiring is very satisfying.
+Here is the PCB design. The wiring is very satisfying. The reason there is no edge-cuts is because I am going to use a rectangular PCB Dev Board rather than get a custom PCB printed because it is cheaper. This makes edge-cuts a useless addition to the design.
 
 ## Bill Of Materials
 
@@ -17,10 +17,12 @@ Here is the PCB design. The wiring is very satisfying.
 | Arduino Pro Micro | 1 | 9.33 |
 | Breadboard | 1 | 8.85 |
 | Jumper Wire | 130 | 7.92 |
+| Buttons |---:|---:|
+| PCB Dev Board |---:|---:|
 
 The prices are in $USD. I am using the Arduino Pro Micro as a 'brain' for the project. The wires will be used to jump across my PCB Development Board, and I will use the breadboard to test code and wiring because I am not confident enough in my code to want to just hope for the best.
 
-I already own a PCB Development Board, and 8 Buttons, so didn't need to but them on the BOM.
+I already own a PCB Development Board, and 8 Buttons, so I will not have to pay for them.
 
 ## What I Have Learnt
 
