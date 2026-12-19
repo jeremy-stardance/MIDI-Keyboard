@@ -6,10 +6,6 @@ This is for week 3 of Hack Club Half-Life
 
 This is my schematic for eight buttons, run on an Arduino Pro Micro. It should allow me to create an output of notes C through to C.
 
-![Image](https://github.com/jeremy-stardance/MIDI-Keyboard/blob/main/Images/Screenshot%202026-10-22%20112521.png)
-
-Here is the PCB design. The wiring is very satisfying. The reason there is no edge-cuts is because I am going to use a rectangular PCB Dev Board rather than get a custom PCB printed because it is cheaper. This makes edge-cuts a useless addition to the design.
-
 ## Bill Of Materials
 
 | Component | Quantity | Cost ($) |
