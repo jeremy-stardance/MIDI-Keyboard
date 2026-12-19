@@ -6,6 +6,12 @@ This is for week 3 of Hack Club Half-Life
 
 This is my schematic for eight buttons, run on an Arduino Pro Micro. It should allow me to create an output of notes C through to C.
 
+Here is an image of my coding too:
+
+![Image](https://github.com/jeremy-stardance/MIDI-Keyboard/blob/main/Images/Screenshot%202026-10-22%20112729.png)
+
+I just thought I would make it clear on my readme that I am using MIDIUSB.h.
+
 ## Bill Of Materials
 
 | Component | Quantity | Cost ($) |
