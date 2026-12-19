@@ -15,14 +15,14 @@ Here is the PCB design. The wiring is very satisfying. The reason there is no ed
 | Component | Quantity | Cost ($) |
 |---|---:|---:|
 | Arduino Pro Micro | 1 | 9.33 |
-| Breadboard | 1 | 8.85 |
-| Jumper Wire | 130 | 7.92 |
-| Buttons |---:|---:|
-| PCB Dev Board |---:|---:|
+| Breadboard | 1 | 3.41 |
+| Jumper Wire | 65 | 4.15 |
+| Buttons |50|1.93|
+| PCB Dev Board |1|6.59|
 
 The prices are in $USD. I am using the Arduino Pro Micro as a 'brain' for the project. The wires will be used to jump across my PCB Development Board, and I will use the breadboard to test code and wiring because I am not confident enough in my code to want to just hope for the best.
 
-I already own a PCB Development Board, and 8 Buttons, so I will not have to pay for them.
+I already own a PCB Development Board, but its original cost has been added to my BOM anyway.
 
 ## What I Have Learnt
 
